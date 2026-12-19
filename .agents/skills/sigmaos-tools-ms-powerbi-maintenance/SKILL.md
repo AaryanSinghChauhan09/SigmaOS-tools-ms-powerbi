@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-ms-powerbi-maintenance
-description: Maintain SigmaOS-tools-ms-powerbi (system): tools ms powerbi component
+description: "Maintain SigmaOS-tools-ms-powerbi (system): tools ms powerbi component"
 ---
 
 # SigmaOS-tools-ms-powerbi Maintenance & Parity Skill
