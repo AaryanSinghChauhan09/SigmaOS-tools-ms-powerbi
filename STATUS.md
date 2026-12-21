@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools ms powerbi component
+- **Description:** Power BI dataset model and DAX measure registry for SigmaOS BI integration
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-ms-powerbi` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

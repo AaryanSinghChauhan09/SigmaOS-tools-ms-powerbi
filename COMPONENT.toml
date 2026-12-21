@@ -3,7 +3,7 @@ name = "SigmaOS-tools-ms-powerbi"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools ms powerbi component"
+description = "Power BI dataset model and DAX measure registry for SigmaOS BI integration"
 upstream = []
 
 [contract]
