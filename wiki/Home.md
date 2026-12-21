@@ -4,7 +4,7 @@ tools ms powerbi component
 
 ## Overview
 
-`SigmaOS-tools-ms-powerbi` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-ms-powerbi` — Power BI dataset model and DAX measure registry for SigmaOS BI integration. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
