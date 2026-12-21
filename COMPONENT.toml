@@ -7,7 +7,7 @@ description = "Power BI dataset model and DAX measure registry for SigmaOS BI in
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-ms-powerbi", "sigmaos-tools-ms-powerbi"]
 depends_on = []
 
 [maturity]
