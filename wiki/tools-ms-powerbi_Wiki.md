@@ -4,7 +4,7 @@ tools ms powerbi component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-ms-powerbi`, `sigmaos-tools-ms-powerbi`
 - **Maturity:** Implemented
 - **Language:** rust
 
