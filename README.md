@@ -1,6 +1,6 @@
 # SigmaOS-tools-ms-powerbi
 
-- **Description:** tools ms powerbi component
+- **Description:** Power BI dataset model and DAX measure registry for SigmaOS BI integration
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~156 non-empty LOC
 - **Tests:** `tests/` present
