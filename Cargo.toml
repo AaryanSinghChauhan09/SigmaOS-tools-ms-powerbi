@@ -2,5 +2,5 @@
 name = "tools-ms-powerbi"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS Microsoft Power BI dataset and DAX measure bridge"
+description = "Power BI dataset model and DAX measure registry for SigmaOS BI integration"
 license = "GPL-3.0-or-later"
