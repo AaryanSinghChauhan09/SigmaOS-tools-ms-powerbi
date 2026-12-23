@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-tools-ms-powerbi` code, tests, manife
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "tools-ms-powerbi", "sigmaos-tools-ms-powerbi" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
